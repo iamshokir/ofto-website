@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="tg">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Фонди энергетикии OFTO — барқи офтобӣ барои мактабҳои кӯҳистонӣ</title>
@@ -250,6 +251,7 @@
   .join-pic figcaption { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 1; display: flex; gap: 10px; flex-wrap: wrap; }
   .join-pic figcaption span { color: #f0e8d6; font-size: clamp(1.2rem, 2.2vw, 1.7rem); font-weight: 600; }
   .join-pic figcaption span + span::before { content: "·"; margin-right: 10px; color: #ffb347; }
+  @media (max-width: 520px) { .join-pic figcaption { gap: 6px; } .join-pic figcaption span { font-size: 1rem; } .join-pic figcaption span + span::before { margin-right: 6px; } }
   .join .cards { grid-template-columns: 1fr; }
   .join .cards article { flex-direction: row; gap: 18px; align-items: flex-start; padding: 22px; transition: border-color .4s, box-shadow .4s; }
   .join .cards article > div { display: flex; flex-direction: column; gap: 8px; flex: 1; }
@@ -265,7 +267,7 @@
   .foot strong { color: var(--cream); font-weight: 600; }
   .foot a:hover { color: #ffb347; }
   .v2 a:focus-visible, .foot a:focus-visible { outline: 2px solid #c97a12; outline-offset: 3px; border-radius: 6px; }
-  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform 1.1s var(--ease); }
+  .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform 1.1s var(--ease); }
   .reveal.shown { opacity: 1; transform: none; }
   @media (max-width: 900px) {
     .who { grid-template-columns: 1fr; } .who-photo { max-width: 280px; justify-self: start; }
@@ -355,7 +357,7 @@
       <div class="stats">
         <div><b>2025</b><span>аз ин сол кор мекунем</span></div>
         <div><b>6</b><span>кори илмӣ</span></div>
-        <div><b>4</b><span>кишвар, ки ихтиёриёни мо аз онҳоянд</span></div>
+        <div><b>2</b><span>минтақаи тадқиқот: Тоҷикистон ва иёлати Ню-Йорк</span></div>
         <div><b>6</b><span>бойгонии кушодаи код ва маълумот</span></div>
       </div>
     </div>
@@ -377,13 +379,13 @@
   </section>
 
   <section class="band reveal" aria-label="Паём ба дастгирикунандагон">
-    <p>Вақт, малака ё дастгирии худро диҳед — ҳар қадам ба як синфхонаи дигар равшанӣ меорад.</p>
+    <p>Мактаби аввалини озмоишӣ ҳоло системаи офтобӣ надорад. Ба мо дар сохтани он кумак кунед.</p>
   </section>
 
   <section class="join reveal">
     <div class="join-head">
-      <h2>Ба тағйирот саҳм гузоред</h2>
-      <p>Хайрия кунед, ихтиёрӣ шавед ё шарики мо гардед. Ҳар кадоме лоиҳаи аввалини озмоиширо наздиктар мекунад.</p>
+      <h2>Дар сохтани лоиҳаи аввал кумак кунед</h2>
+      <p>Хайрия кунед, ихтиёрӣ шавед ё шарики мо гардед.</p>
     </div>
     <div class="join-grid">
       <figure class="join-pic">
@@ -395,19 +397,19 @@
         <article>
           <svg class="win" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M24 8v32M6 24h36"/></svg>
           <div><h3>Хайрия</h3><p>Лоиҳаи аввалини озмоишии моро дастгирӣ кунед: системаи офтобӣ бо аккумулятор барои як мактаби кӯҳистонии Тоҷикистон.</p>
-          <p class="thanks">Ташаккур. Синфхона маҳз ҳамин тавр равшан мешавад.</p>
+          <p class="thanks">Маълумоти пардохтро бо почтаи электронӣ мефиристем.</p>
           <a class="btn-dark" href="contact.html#donate">Хайрия кардан</a></div>
         </article>
         <article>
           <svg class="win" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M24 8v32M6 24h36"/></svg>
           <div><h3>Ихтиёрӣ</h3><p>Донишҷӯён ва муҳандисон метавонанд аз ҳар ҷое бо маълумот, моделсозӣ ва омӯзиши адабиёт кумак кунанд.</p>
-          <p class="thanks">Малакаи шумо чароғҳоро фурӯзон нигоҳ медорад.</p>
+          <p class="thanks">Барои оғоз як мактуб дар бораи малакаи шумо кифоя аст.</p>
           <a class="btn-dark" href="contact.html#involved">Ҳамроҳ шудан</a></div>
         </article>
         <article>
           <svg class="win" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M24 8v32M6 24h36"/></svg>
           <div><h3>Шарикӣ</h3><p>Мактабҳо, донишгоҳҳо ва фондҳо: биёед якҷоя бифаҳмем, ки оё ин кор ба биноҳои шумо мувофиқ аст.</p>
-          <p class="thanks">Якҷоя мо ба мактабҳои бештар мерасем.</p>
+          <p class="thanks">Бо як мактуб дар бораи бинои худ оғоз кунед.</p>
           <a class="btn-dark" href="contact.html#involved">Биёед гуфтугӯ кунем</a></div>
         </article>
       </div>

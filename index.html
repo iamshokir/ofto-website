@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>OFTO Energy Foundation — Solar power for mountain schools</title>
@@ -249,6 +250,7 @@
   .join-pic figcaption { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 1; display: flex; gap: 10px; flex-wrap: wrap; }
   .join-pic figcaption span { color: #f0e8d6; font-size: clamp(1.2rem, 2.2vw, 1.7rem); font-weight: 600; }
   .join-pic figcaption span + span::before { content: "·"; margin-right: 10px; color: #ffb347; }
+  @media (max-width: 520px) { .join-pic figcaption { gap: 6px; } .join-pic figcaption span { font-size: 1rem; } .join-pic figcaption span + span::before { margin-right: 6px; } }
   .join .cards { grid-template-columns: 1fr; }
   .join .cards article { flex-direction: row; gap: 18px; align-items: flex-start; padding: 22px; transition: border-color .4s, box-shadow .4s; }
   .join .cards article > div { display: flex; flex-direction: column; gap: 8px; flex: 1; }
@@ -264,7 +266,7 @@
   .foot strong { color: var(--cream); font-weight: 600; }
   .foot a:hover { color: #ffb347; }
   .v2 a:focus-visible, .foot a:focus-visible { outline: 2px solid #c97a12; outline-offset: 3px; border-radius: 6px; }
-  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform 1.1s var(--ease); }
+  .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .9s var(--ease), transform 1.1s var(--ease); }
   .reveal.shown { opacity: 1; transform: none; }
   @media (max-width: 900px) {
     .who { grid-template-columns: 1fr; } .who-photo { max-width: 280px; justify-self: start; }
@@ -334,7 +336,7 @@
 
       <div class="copy in-copy">
         <p class="slogan">Light one classroom. Then the world.</p>
-        <p>OFTO Energy Foundation is a U.S. nonprofit researching solar microgrids for off-grid mountain schools — starting in Tajikistan.</p>
+        <p>OFTO Energy Foundation is a U.S. nonprofit researching solar microgrids for off-grid mountain schools, starting in Tajikistan.</p>
         <a class="cta" href="research.html">Read our research
           <span class="arrow" aria-hidden="true">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -354,7 +356,7 @@
       <div class="stats">
         <div><b>2025</b><span>working since</span></div>
         <div><b>6</b><span>research manuscripts</span></div>
-        <div><b>4</b><span>countries our volunteers are from</span></div>
+        <div><b>2</b><span>regions studied: Tajikistan and New York State</span></div>
         <div><b>6</b><span>open code and data archives</span></div>
       </div>
     </div>
@@ -376,13 +378,13 @@
   </section>
 
   <section class="band reveal" aria-label="A message to supporters">
-    <p>Whether you give your time, your skills or your support, every step brings light to one more classroom.</p>
+    <p>The first pilot school still has no solar system. Help us build it.</p>
   </section>
 
   <section class="join reveal">
     <div class="join-head">
-      <h2>Be part of the change</h2>
-      <p>Donate, volunteer or partner with us. Each one moves the first pilot closer.</p>
+      <h2>Help build the first pilot</h2>
+      <p>Donate, volunteer or partner with us.</p>
     </div>
     <div class="join-grid">
       <figure class="join-pic">
@@ -394,19 +396,19 @@
         <article>
           <svg class="win" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M24 8v32M6 24h36"/></svg>
           <div><h3>Donate</h3><p>Support our first pilot: a solar-plus-storage system for a mountain school in Tajikistan.</p>
-          <p class="thanks">Thank you. This is how a classroom lights up.</p>
+          <p class="thanks">We send the payment details by email.</p>
           <a class="btn-dark" href="contact.html#donate">Make a donation</a></div>
         </article>
         <article>
           <svg class="win" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M24 8v32M6 24h36"/></svg>
           <div><h3>Volunteer</h3><p>Students and engineers can help with data, modelling and literature reviews, from anywhere.</p>
-          <p class="thanks">Your skills keep the lights on.</p>
+          <p class="thanks">One email about your skills is enough to start.</p>
           <a class="btn-dark" href="contact.html#involved">Join us</a></div>
         </article>
         <article>
           <svg class="win" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M24 8v32M6 24h36"/></svg>
           <div><h3>Partner</h3><p>Schools, universities and foundations: let us find out together whether this work fits your buildings.</p>
-          <p class="thanks">Together we reach more schools.</p>
+          <p class="thanks">Start with one email about your building.</p>
           <a class="btn-dark" href="contact.html#involved">Let’s talk</a></div>
         </article>
       </div>
@@ -424,13 +426,13 @@
   // face: [x%, y%] of the child's face in scene.png — replaced by real portraits later.
   const KIDS = {
     mission:  { title: "Our mission",  face: [45.2, 65.4], href: "mission.html",
-                text: "Reliable solar power for off-grid mountain schools, so children can learn with light, heat and computers — starting in Tajikistan." },
+                text: "Reliable solar power for off-grid mountain schools, so children can learn with light, heat and computers. We start in Tajikistan." },
     research: { title: "Research",     face: [50.5, 63.5], href: "research.html",
-                text: "Our manuscripts on school microgrids, battery storage and winter resilience — with open code and data." },
+                text: "Our manuscripts on school microgrids, battery storage and winter resilience, with open code and data." },
     team:     { title: "Team",         face: [57.4, 66.4], href: "team.html",
                 text: "Our volunteer researchers are from Tajikistan, Russia, Turkey and India, led by founder Shokirdzhon Ismoilov." },
     involved: { title: "Get involved", face: [62.5, 65.4], href: "contact.html#involved",
-                text: "Join as a researcher or volunteer, or donate to our first pilot — a solar-plus-storage system for a mountain school in Tajikistan." },
+                text: "Join as a researcher or volunteer, or donate to our first pilot: a solar-plus-storage system for a mountain school in Tajikistan." },
     contact:  { title: "Contact",      face: [66.4, 68.0], href: "contact.html",
                 text: "shokir@oftoenergy.org" }
   };
